@@ -1,0 +1,15 @@
+[
+ {
+  "calculate_fare": 45600.0,
+  "depature": "COM",
+  "destination": "CH",
+  "docstatus": 0,
+  "doctype": "Flight",
+  "flight_name": "ABC",
+  "flight_source": "AC",
+  "modified": "2025-09-19 15:10:10.469303",
+  "name": "Flight-19-09-25",
+  "per_distance": 456,
+  "per_km_amount": 100
+ }
+]
